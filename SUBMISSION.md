@@ -2,7 +2,7 @@
 
 - Author / submitter: David Balsa <davidbp87@gmail.com>
 - Consent to submit: yes
-- Planned repository URL: https://github.com/davidbp87-droid/erdos-459-smooth-successor-census
+- Repository URL: https://github.com/davidbp87-droid/erdos-459-smooth-successor-census
 - Status: finite partial advance only. This is not a complete solution of
   Erdős problem #459 and no prize eligibility is claimed.
 

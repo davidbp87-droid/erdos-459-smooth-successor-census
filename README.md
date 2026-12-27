@@ -1,6 +1,6 @@
 # Erdős #459 — exact census of the smooth successor f(u), u <= 200000
 
-Planned repository: https://github.com/davidbp87-droid/erdos-459-smooth-successor-census
+Repository: https://github.com/davidbp87-droid/erdos-459-smooth-successor-census
 
 ## Definition and finite result (partial advance only)
 
@@ -42,9 +42,11 @@ next power of the smallest prime factor of u.
   for 2 <= u <= 256 and fixture values f(2)=4, f(3)=9, f(7)=49,
   f(101)=10201, f(6)=8, f(14)=16, f(4)=8. Our census extends the
   exact table to 200000; we do not claim the values up to 256.
-- OEIS searches on 2026-12-26 found no matching sequence for f(u),
-  so there was no OEIS b-file or LINKS section to check; a search
-  miss is not proof of absence.
+- OEIS searches on 2026-12-26 found no matching sequence for f(u);
+  that was wrong. Correction (reviewer note, 2026-12-27): f(u) is
+  OEIS A289280, cited in the Formal Conjectures file, and its 9999
+  b-file terms agree with ours. This census is therefore presented
+  as a confirmation/extension of A289280, not as a new sequence.
 - Zenodo/DataCite searches on 2026-12-26 found no specific #459
   deposit. A search miss is not proof of absence or of novelty.
 
